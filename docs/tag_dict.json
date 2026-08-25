@@ -1,0 +1,374 @@
+[
+  {
+    "tag_id": "tag_001",
+    "tag_name": "诗",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_002",
+    "tag_name": "词",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_003",
+    "tag_name": "曲",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_004",
+    "tag_name": "赋",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_005",
+    "tag_name": "骈文",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_006",
+    "tag_name": "散文",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_007",
+    "tag_name": "雅言警句",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_008",
+    "tag_name": "戏曲唱词",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_009",
+    "tag_name": "歌词",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_010",
+    "tag_name": "对联",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_011",
+    "tag_name": "禅偈",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_012",
+    "tag_name": "语录体",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_013",
+    "tag_name": "笔记体",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_014",
+    "tag_name": "蒙学读物",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_015",
+    "tag_name": "白话小说节选",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_016",
+    "tag_name": "书信体",
+    "tag_type": "体裁",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_017",
+    "tag_name": "豁达",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_018",
+    "tag_name": "释然",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_019",
+    "tag_name": "欣然",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_020",
+    "tag_name": "温情",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_021",
+    "tag_name": "闲适",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_022",
+    "tag_name": "希望",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_023",
+    "tag_name": "从容",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_024",
+    "tag_name": "知足",
+    "tag_type": "情感基调",
+    "valence": 1
+  },
+  {
+    "tag_id": "tag_025",
+    "tag_name": "平静",
+    "tag_type": "情感基调",
+    "valence": 0
+  },
+  {
+    "tag_id": "tag_026",
+    "tag_name": "哲思",
+    "tag_type": "情感基调",
+    "valence": 0
+  },
+  {
+    "tag_id": "tag_027",
+    "tag_name": "独处",
+    "tag_type": "情感基调",
+    "valence": 0
+  },
+  {
+    "tag_id": "tag_028",
+    "tag_name": "苍凉",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_029",
+    "tag_name": "孤独",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_030",
+    "tag_name": "思念",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_031",
+    "tag_name": "惆怅",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_032",
+    "tag_name": "愤懑",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_033",
+    "tag_name": "感伤",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_034",
+    "tag_name": "遗憾",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_035",
+    "tag_name": "无奈",
+    "tag_type": "情感基调",
+    "valence": -1
+  },
+  {
+    "tag_id": "tag_036",
+    "tag_name": "离别",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_037",
+    "tag_name": "羁旅",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_038",
+    "tag_name": "归隐",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_039",
+    "tag_name": "思乡",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_040",
+    "tag_name": "爱情",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_041",
+    "tag_name": "山水",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_042",
+    "tag_name": "治学",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_043",
+    "tag_name": "岁时",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_044",
+    "tag_name": "成长",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_045",
+    "tag_name": "挫折",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_046",
+    "tag_name": "自省",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_047",
+    "tag_name": "家国情怀",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_048",
+    "tag_name": "友情",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_049",
+    "tag_name": "无常",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_050",
+    "tag_name": "日常",
+    "tag_type": "主题",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_051",
+    "tag_name": "冲淡",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_052",
+    "tag_name": "纤秾",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_053",
+    "tag_name": "沉著",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_054",
+    "tag_name": "高古",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_055",
+    "tag_name": "典雅",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_056",
+    "tag_name": "绮丽",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_057",
+    "tag_name": "自然",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_058",
+    "tag_name": "含蓄",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_059",
+    "tag_name": "豪放",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_060",
+    "tag_name": "婉约",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_061",
+    "tag_name": "直白",
+    "tag_type": "风格",
+    "valence": null
+  },
+  {
+    "tag_id": "tag_062",
+    "tag_name": "沉郁",
+    "tag_type": "风格",
+    "valence": null
+  }
+]

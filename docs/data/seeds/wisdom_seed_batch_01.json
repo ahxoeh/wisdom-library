@@ -1,0 +1,2694 @@
+[
+  {
+    "content": {
+      "id": "c0001-9963d101",
+      "text": "本书讲述了古印度婆罗门之子悉达多为了寻找真实的自我，放弃了高贵的出身与繁华的生活，踏上漫长求道之旅，最终在河水边顿悟，找到内心宁静的生命历程。",
+      "granularity": "book",
+      "char_count": 71,
+      "author_name": "赫尔曼·黑塞",
+      "era": "20世纪",
+      "civilization": "欧洲",
+      "original_language": "德语",
+      "translator": "姜乙",
+      "edition": "果麦文化2017年版",
+      "source_id": null,
+      "source_title": "《悉达多》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": null,
+      "background_knowledge": "黑塞凭借本书及其它作品获得了1946年诺贝尔文学奖。",
+      "curator_note": "在人生的不同阶段读这本书，都会有不一样的体悟。当我们陷入对物质或他人评价的执念，感到焦躁迷茫时，悉达多的故事就像一面镜子，提醒我们向内寻找。它告诉我们，知识可以传授，但智慧只能自己去体验。这本书不是用来快速阅读的，而是适合在夜深人静或心烦意乱时，慢慢翻阅，让它带你重新找回内心的平和与从容。强烈推荐给每一个正在人生旷野中寻找自我坐标的人。",
+      "external_source": "各大电商平台及电子书平台均有售",
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "白话小说节选",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "释然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "从容",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "成长",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "自省",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_026",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0002-b00d32e3",
+      "text": "谁此时没有房子，就不必建造，谁此时孤独，就永远孤独。",
+      "granularity": "seed",
+      "char_count": 26,
+      "author_name": "里尔克",
+      "era": "20世纪",
+      "civilization": "欧洲",
+      "original_language": "德语",
+      "translator": "冯至",
+      "edition": "上海译文出版社版",
+      "source_id": null,
+      "source_title": "《秋日》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "本诗作于1902年9月，里尔克当时旅居巴黎，面对即将到来的严冬写下此诗。",
+      "curator_note": "秋天有一种将人推向内心深处的力量。当外界变得寒冷萧瑟，我们也更倾向于面对真实的自我。这段话不是在宣扬悲观，而是陈述一种属于秋日的深刻平静。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "独处",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_027",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0003-65a698f5",
+      "text": "过去都是假的，回忆是一条没有归途的路，以往的一切春天都无法复原。",
+      "granularity": "seed",
+      "char_count": 32,
+      "author_name": "加西亚·马尔克斯",
+      "era": "20世纪",
+      "civilization": "拉美",
+      "original_language": "西班牙语",
+      "translator": "范晔",
+      "edition": "南海出版公司2011年版",
+      "source_id": null,
+      "source_title": "《百年孤独》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "这句话出现在小说中布恩迪亚上校晚年回顾一生时的心理描写中。",
+      "curator_note": "无论曾经多么繁华或刻骨铭心，逝去的时间永远无法重来。回忆有时就像一个美丽的陷阱，让人深陷其中无法自拔，这份沉重而透彻的苍凉，适合在深夜独自咀嚼。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "白话小说节选",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "苍凉",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "孤独",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_020",
+        "relevance_score": 7
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0004-ba798502",
+      "text": "使生如夏花之绚烂，死如秋叶之静美。",
+      "granularity": "work",
+      "char_count": 17,
+      "author_name": "泰戈尔",
+      "era": "20世纪",
+      "civilization": "南亚",
+      "original_language": "英语",
+      "translator": "郑振铎",
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《飞鸟集》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "《飞鸟集》是泰戈尔的一部极富哲理的英文格言诗集。",
+      "curator_note": "生命的长度或许有限，但我们可以决定它的质感。无论是热烈盛放，还是从容谢幕，这都是对生命最极致的尊重。读懂这句话，便能多一份豁达。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "欣然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_028",
+        "relevance_score": 10
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0005-941b7598",
+      "text": "三种简单然而极其强烈的激情，支配着我的一生：对爱情的渴望，对知识的追求，以及对人类苦难不可遏制的同情。",
+      "granularity": "fragment",
+      "char_count": 51,
+      "author_name": "伯特兰·罗素",
+      "era": "20世纪",
+      "civilization": "欧洲",
+      "original_language": "英语",
+      "translator": "王正平",
+      "edition": "商务印书馆版",
+      "source_id": null,
+      "source_title": "《我为什么而活着》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "这是罗素自传的序言开篇，总结了其一生的精神动力。",
+      "curator_note": "一个人为何而活？罗素给出了非常纯粹的答案。在复杂浮躁的现代生活中，偶尔重温这样真诚的自白，能帮我们拨开迷雾，看清自己真正渴求的事物。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "自省",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "爱情",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_029",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0006-5a08aa48",
+      "text": "本书收录了汪曾祺谈论花鸟虫鱼、各地风物与故人往事的散文，用平和闲适的笔调，写尽了世间最寻常草木里的生机与趣味。",
+      "granularity": "book",
+      "char_count": 55,
+      "author_name": "汪曾祺",
+      "era": "现当代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "江苏凤凰文艺出版社2018年版",
+      "source_id": null,
+      "source_title": "《人间草木》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": null,
+      "background_knowledge": "汪曾祺被誉为“中国最后一个纯粹的文人”，其散文具有极高的文学价值与生活情趣。",
+      "curator_note": "如果你觉得生活节奏太快、压力太大，这本书就是最好的心灵解药。汪老先生的文字有一种神奇的魔力，能让人在鸡毛蒜皮的琐事中看出诗意。他写栀子花、写咸鸭蛋，都充满着对生活的深深眷恋与欣然。读这本书，就像是在一个悠闲的午后，和一位睿智慈祥的老人喝茶闲聊，一切焦躁都会随之烟消云散。推荐给需要放松身心、找回生活乐趣的你。",
+      "external_source": "各实体书店及当当、京东等平台均可购买",
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "闲适",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "温情",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "欣然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_030",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0007-bed15306",
+      "text": "燕子去了，有再来的时候；杨柳枯了，有再青的时候；桃花谢了，有再开的时候。但是，聪明的，你告诉我，我们的日子为什么一去不复返呢？——是有人偷了他们罢：那是谁？又藏在何处呢？是他们自己逃走罢：现在又到了哪里呢？我不知道他们给了我多少日子；但我的手确乎是渐渐空虚了。在默默里算着，八千多日子已经从我手中溜去；像针尖上一滴水滴在大海里，我的日子滴在时间的流里，没有声音，也没有影子。",
+      "granularity": "essay",
+      "char_count": 187,
+      "author_name": "朱自清",
+      "era": "民国",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《匆匆》节选",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": null,
+      "background_knowledge": "此文写于1922年，作者当时二十四岁，有感于时光流逝而作。",
+      "curator_note": "时间是最公平又最残酷的东西。当我们停下来审视生活时，常常会像作者一样产生时光飞逝的错觉。这段文字并没有给出答案，只是用细腻的笔触把那种抓不住时间的怅惘与平静的反思写到了极致，让人在匆匆步履中获得片刻的清醒。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_031",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0008-a01a0cf0",
+      "text": "雨后，院里来了个看水管的工人。他约莫四十岁上下，穿了一身青布衣裤。他在院子里站了一会，就坐在台阶上，点起一支烟来。他抽着烟，看着院子里的花草。那些花草经过了雨的洗涤，都显得格外精神。他看着看着，嘴角露出一丝微笑。那微笑，像雨后的阳光一样，明朗，温暖。我觉得，他虽然只是个普通的工人，但他心里也有着对美的感受，有着对生活的欣悦。",
+      "granularity": "essay",
+      "char_count": 163,
+      "author_name": "汪曾祺",
+      "era": "现当代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "版本未核实",
+      "source_id": null,
+      "source_title": "[佚名短篇]",
+      "authority_level": "L2",
+      "origin_uncertain": true,
+      "standalone_ok": null,
+      "background_knowledge": "",
+      "curator_note": "生活里最打动人的，往往就是这些不经意的瞬间。一个陌生人因一草一木而流露出的真诚微笑，足以照亮旁观者的一整天。哪怕生活再平凡疲惫，只要还保留着感受美好的能力，我们的内心就依然会有阳光照进。这篇小文读来如沐春风。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "温情",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "欣然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_032",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0009-e2fb00e9",
+      "text": "我多么希望，有一个门口\n早晨，阳光照在草上\n我们站着\n扶着自己的门扇\n门很低，但太阳是明亮的\n草在结它的种子\n风在摇它的叶子\n我们站着，不说话\n就十分美好",
+      "granularity": "work",
+      "char_count": 77,
+      "author_name": "顾城",
+      "era": "现当代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《门前》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "顾城是中国朦胧诗派的重要代表人物之一，其诗歌多充满童真与梦幻色彩。",
+      "curator_note": "最极致的浪漫往往最简单。不需要华丽的排场，甚至不需要语言交流，只要和对的人在一起，感受微风和阳光，便已足够。这首诗能抚平内心的喧嚣，带来久违的宁静与温情。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "闲适",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "温情",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "爱情",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_033",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0010-1d447715",
+      "text": "你站在桥上看风景，\n看风景人在楼上看你。\n明月装饰了你的窗子，\n你装饰了别人的梦。",
+      "granularity": "work",
+      "char_count": 41,
+      "author_name": "卞之琳",
+      "era": "民国",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "版本未核实",
+      "source_id": null,
+      "source_title": "《断章》",
+      "authority_level": "L2",
+      "origin_uncertain": true,
+      "standalone_ok": true,
+      "background_knowledge": "此诗创作于1935年，通过意象的交错展现了人与人、人与物之间相对互存的关系。",
+      "curator_note": "我们总在羡慕别人，殊不知自己也可能正被别人仰望。世间万物都是相互联系的，没有什么绝对的中心。明白了这个道理，或许就能用更平和、客观的心态去面对生活中的得失了。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_034",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0011-bfe8160e",
+      "text": "微笑着，去唱生活的歌谣。",
+      "granularity": "seed",
+      "char_count": 12,
+      "author_name": "史铁生",
+      "era": "现当代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《我与地坛》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "史铁生双腿瘫痪后，在地坛公园中度过了漫长的思考时光，感悟出了生命的韧性。",
+      "curator_note": "面对命运的重击，还能保持微笑，这需要何等强大的内心。当我们因为一点小挫折就抱怨时，这句简单的话就像一阵强心剂，提醒我们用豁达的态度去迎接生活的挑战。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_035",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0012-48cc7422",
+      "text": "生命是一袭华美的袍，爬满了蚤子。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "张爱玲",
+      "era": "民国",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "北京十月文艺出版社版",
+      "source_id": null,
+      "source_title": "《天才梦》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "张爱玲写下此句时还是一名少女，却已展现出对人性的深刻洞察与悲观基调。",
+      "curator_note": "外表再光鲜亮丽的生活，背后也有不为人知的琐碎与不堪。这种近乎冷酷的清醒，虽然让人感到一丝苍凉，但也戳破了对完美的幻想，教人坦然接纳生活的不如意。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "苍凉",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_036",
+        "relevance_score": 7
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0013-3b181b85",
+      "text": "岁月不饶人，我亦未曾饶过岁月。",
+      "granularity": "seed",
+      "char_count": 15,
+      "author_name": "木心",
+      "era": "现当代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "广西师范大学出版社版",
+      "source_id": null,
+      "source_title": "《云雀叫了一整天》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "木心一生历经磨难，却始终保持着精神的高贵与艺术的追求。",
+      "curator_note": "时间对待每个人都是平等的，关键在于我们如何对待时间。在岁月的流逝面前，不妥协、不虚度，就是对自己最好的交代。这句话透着一种历经千帆后的从容与坚定。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "语录体",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "成长",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_037",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0014-0cbd475a",
+      "text": "我行过许多地方的桥，看过许多次数的云，喝过许多种类的酒，却只爱过一个正当最好年龄的人。",
+      "granularity": "seed",
+      "char_count": 43,
+      "author_name": "沈从文",
+      "era": "民国",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "版本未核实",
+      "source_id": null,
+      "source_title": "《沈从文家书》",
+      "authority_level": "L2",
+      "origin_uncertain": true,
+      "standalone_ok": true,
+      "background_knowledge": "这是沈从文写给妻子张兆和的情书中的名句。",
+      "curator_note": "阅尽世间万象，心中唯有一人。这种纯粹而深情的告白，没有华丽的辞藻，却有着直击人心的力量。在快节奏的现代，这样执着的温情显得尤为珍贵。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "书信体",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "温情",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "知足",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "爱情",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_038",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0015-14679bd2",
+      "text": "秋天，这北国的秋天，若留得住的话，我愿把寿命的三分之二折去，换得一个三分之一的零头。",
+      "granularity": "seed",
+      "char_count": 42,
+      "author_name": "郁达夫",
+      "era": "民国",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《故都的秋》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "写于1934年，表达了作者对北平秋天的极度偏爱与眷恋。",
+      "curator_note": "为了留住某种极致的美好，甚至愿意付出生命的代价。这份痴迷中带着一丝无可奈何的怅惘，深深触动了我们内心对美好事物易逝的遗憾感。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "惆怅",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "思乡",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_039",
+        "relevance_score": 7
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0016-12fbffb5",
+      "text": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
+      "granularity": "seed",
+      "char_count": 19,
+      "author_name": "苏轼",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局2011年点校本《东坡词》",
+      "source_id": null,
+      "source_title": "《定风波·莫听穿林打叶声》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "词作于苏轼被贬黄州期间，途中遇雨，同行皆狼狈，独苏轼泰然自若。",
+      "curator_note": "人生总有突如其来的风雨，只要心境豁达，即便装备简陋，也能走得比骑马还要轻快。这句话有着强大的治愈力，帮你驱散眼前的阴霾。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "从容",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_003",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0017-2082260f",
+      "text": "沉舟侧畔千帆过，病树前头万木春。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "刘禹锡",
+      "era": "中唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社版",
+      "source_id": null,
+      "source_title": "《酬乐天扬州初逢席上见赠》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "刘禹锡被贬二十三年后返回洛阳，借此句表达对世事变迁的达观态度。",
+      "curator_note": "新事物终将取代旧事物，哪怕自己暂时处于低谷，大自然和时代依然充满生机。这种跳出个人得失的大视野，能给人带来重获新生的希望。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_022",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0018-15893efb",
+      "text": "长风破浪会有时，直挂云帆济沧海。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "李白",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《行路难·其一》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "李白在长安遭遇冷落，离开时虽感叹行路艰难，但最终依然充满自信。",
+      "curator_note": "在最迷茫无助的时候，一定要相信自己终有乘风破浪的那一天。这份豪情和自信，是战胜一切困难的底气。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_006",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0019-77e075c3",
+      "text": "行到水穷处，坐看云起时。",
+      "granularity": "seed",
+      "char_count": 12,
+      "author_name": "王维",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《终南别业》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "王维晚年隐居终南山，常独自游玩，随意而行。",
+      "curator_note": "有时候，当我们走到绝境，索性停下来歇歇，说不定就能看到另一番美丽的风景。放下执念，顺应自然，便能得到心灵的真正解脱。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "闲适",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "释然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "归隐",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_001",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0020-3f7d7a4b",
+      "text": "谁道人生无再少？门前流水尚能西！休将白发唱黄鸡。",
+      "granularity": "seed",
+      "char_count": 24,
+      "author_name": "苏轼",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局2011年点校本《东坡词》",
+      "source_id": null,
+      "source_title": "《浣溪沙·游蕲水清泉寺》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "苏轼贬谪黄州期间游蕲水清泉寺，看到寺前溪水西流，有感而发。",
+      "curator_note": "年龄从来不是阻碍我们重新开始的理由。只要心里有一股不服输的劲儿，无论多少岁，都可以活出青春的姿态。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "成长",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_040",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0021-037f88ff",
+      "text": "山重水复疑无路，柳暗花明又一村。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "陆游",
+      "era": "南宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《游山西村》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "陆游罢归故里，在山村游览时写下此句，实则暗含对国家前途和自己命运的期许。",
+      "curator_note": "看似无解的困局，也许再往前走一步，就会迎来转机。当你觉得无路可走时，不妨多给自己一点耐心。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "欣然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_006",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0022-84d5843a",
+      "text": "青山遮不住，毕竟东流去。",
+      "granularity": "seed",
+      "char_count": 12,
+      "author_name": "辛弃疾",
+      "era": "南宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社2007年版《稼轩词编年笺注》",
+      "source_id": null,
+      "source_title": "《菩萨蛮·书江西造口壁》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "辛弃疾在江西造口题写此词，借江水东流表达不可阻挡的历史趋势。",
+      "curator_note": "无论遇到多大的阻碍，时代的洪流和事物发展的规律都是无法违背的。认清这一点，我们就能更加释怀，不与无法改变的事情较劲。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "释然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_003",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0023-171b89fc",
+      "text": "天生我材必有用，千金散尽还复来。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "李白",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《将进酒》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "李白与友人饮酒时所作，虽政治抱负未展，仍保持着高度的自信。",
+      "curator_note": "暂时的失意算不了什么，只要相信自己的价值，千金散尽也能重新挣回。这份狂傲与自信，正是对抗低谷最强大的武器。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "释然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "友情",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_041",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0024-9a1a74d3",
+      "text": "采菊东篱下，悠然见南山。",
+      "granularity": "seed",
+      "char_count": 12,
+      "author_name": "陶渊明",
+      "era": "东晋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《饮酒·其五》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "陶渊明辞官归隐后，在田园生活中写下的千古名句。",
+      "curator_note": "在忙碌纷扰的世界里，我们需要给自己留一个‘东篱’。不刻意追求，不被名利裹挟，那种不期而遇的美好，最让人心生欢喜。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "闲适",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "知足",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "归隐",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_042",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0025-2e8e0bf8",
+      "text": "海内存知己，天涯若比邻。",
+      "granularity": "seed",
+      "char_count": 12,
+      "author_name": "王勃",
+      "era": "初唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《送杜少府之任蜀州》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "一反过去送别诗中悲凉凄怆的基调，开辟了豁达开朗的新境界。",
+      "curator_note": "真正的感情，不会因为距离而淡化。只要心意相通，哪怕远隔天涯，也像近在咫尺。用来慰藉分别时的伤感，再合适不过。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "温情",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "友情",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "离别",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_043",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0026-f9c83148",
+      "text": "子非鱼，安知鱼之乐？",
+      "granularity": "seed",
+      "char_count": 10,
+      "author_name": "庄子",
+      "era": "先秦",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《庄子·秋水》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "这是庄子与惠施在濠水桥上游玩时的一段著名辩论。",
+      "curator_note": "我们往往习惯用自己的标准去评判别人，但其实每个人都有属于自己的快乐。放下评判，尊重他人的选择，也是放过自己。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "治学",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_044",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0027-b2151604",
+      "text": "人生如逆旅，我亦是行人。",
+      "granularity": "seed",
+      "char_count": 12,
+      "author_name": "苏轼",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局2011年点校本《东坡词》",
+      "source_id": null,
+      "source_title": "《临江仙·送钱穆父》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "苏轼在杭州送别好友钱穆父时所作，以羁旅之苦暗喻人生。",
+      "curator_note": "天地间，每个人都只是匆匆过客。既然都是在这世上借住一阵子，又何必对得失太过执着。看透这一点，内心便多了一分平静。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_045",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0028-b20c4783",
+      "text": "逝者如斯夫，不舍昼夜。",
+      "granularity": "seed",
+      "char_count": 11,
+      "author_name": "孔子",
+      "era": "先秦",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《论语·子罕》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "孔子在河边看着流淌的河水，发出对时光流逝、世事变迁的感叹。",
+      "curator_note": "时间就像这河水，日夜不停地流去。与其感叹时光易逝，不如把握当下。这是一种充满哲理的客观凝视，让人在平缓中感受到力量。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "语录体",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_031",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0029-26b00611",
+      "text": "此心光明，亦复何言。",
+      "granularity": "seed",
+      "char_count": 10,
+      "author_name": "王守仁",
+      "era": "明代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社版",
+      "source_id": null,
+      "source_title": "《传习录》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "王阳明临终前，弟子问有何遗言，他微笑说了这八个字。",
+      "curator_note": "只要内心坦荡、无愧于天地，外界的评判便不再重要。这是一种极高的修为，在喧嚣的世界里，为自己保留一片绝对纯粹的领地。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "语录体",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "独处",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "自省",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_046",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0030-fbb09946",
+      "text": "人生若只如初见，何事秋风悲画扇。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "纳兰性德",
+      "era": "清代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社版",
+      "source_id": null,
+      "source_title": "《木兰花·拟古决绝词柬友》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "借用班婕妤被弃的典故，表达对感情变故的哀怨。",
+      "curator_note": "如果一切都能停留在初次相遇时的美好，该多好啊。可惜世间万物往往难以如愿，这份无法倒流的遗憾，总是轻易戳中人心最柔软的角落。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "遗憾",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "惆怅",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "爱情",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_047",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0031-17fd33f6",
+      "text": "此情可待成追忆，只是当时已惘然。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "李商隐",
+      "era": "晚唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《锦瑟》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "《锦瑟》是李商隐的代表作之一，此句为全诗结尾，感慨深长。",
+      "curator_note": "有些感情，在发生的时候我们懵懵懂懂，直到失去后，才在回忆里明白它的分量。这种迟到的觉醒和淡淡的惘然，是成长必须付出的代价。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "遗憾",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "惆怅",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "爱情",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_039",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0032-a37ced10",
+      "text": "多情自古伤离别，更那堪，冷落清秋节！",
+      "granularity": "seed",
+      "char_count": 18,
+      "author_name": "柳永",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局2012年点校本《乐章集校注》",
+      "source_id": null,
+      "source_title": "《雨霖铃·寒蝉凄切》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "柳永离京赴外地时与情人送别之作，情感真挚凄婉。",
+      "curator_note": "重情重义的人，面对离别总是分外痛苦，更何况是在这样萧瑟冷清的秋天。这句词把离别时的那种肝肠寸断写得淋漓尽致，适合放肆流泪。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "感伤",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "离别",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "思念",
+        "tag_type": "情感基调",
+        "valence": -1
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_039",
+        "relevance_score": 7
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0033-92ba0e88",
+      "text": "抽刀断水水更流，举杯消愁愁更愁。",
+      "granularity": "seed",
+      "char_count": 16,
+      "author_name": "李白",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《宣州谢朓楼饯别校书叔云》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "李白在宣州送别族叔李云时所作，表达了内心的极度愤懑。",
+      "curator_note": "有些烦恼就像流淌的河水，越是刻意去斩断，越是汹涌澎湃。借酒浇愁也只是短暂的麻痹。痛快地宣泄出来，或许才是面对郁闷最好的方式。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "愤懑",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "无奈",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "离别",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_048",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0034-560377e7",
+      "text": "岱宗夫如何？齐鲁青未了。\n造化钟神秀，阴阳割昏晓。\n荡胸生曾云，决眦入归鸟。\n会当凌绝顶，一览众山小。",
+      "granularity": "work",
+      "char_count": 51,
+      "author_name": "杜甫",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《望岳》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "杜甫二十四岁科举落第后游历齐赵，见泰山之雄伟而作。",
+      "curator_note": "年轻的心就该像这首诗一样，有一股子要爬到最高处看一看的傲气。当我们被眼前的小事困扰时，读一读，胸襟自然就开阔了。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "成长",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_049",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0035-72e9e54c",
+      "text": "人闲桂花落，夜静春山空。\n月出惊山鸟，时鸣春涧中。",
+      "granularity": "work",
+      "char_count": 25,
+      "author_name": "王维",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《鸟鸣涧》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "王维隐居期间，生动描绘了春山夜晚的静谧之美。",
+      "curator_note": "心若没有安静下来，是听不到桂花落下的声音的。在这个喧嚣的世界里，这首短诗就像一座随身携带的避难所，让你随时能躲进去喘口气。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "闲适",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "归隐",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_050",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0036-42788829",
+      "text": "春眠不觉晓，处处闻啼鸟。\n夜来风雨声，花落知多少。",
+      "granularity": "work",
+      "char_count": 25,
+      "author_name": "孟浩然",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社2000年版《孟浩然诗集笺注》",
+      "source_id": null,
+      "source_title": "《春晓》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "孟浩然隐居鹿门山时所作，以平易的语言写出春日早晨的感受。",
+      "curator_note": "这是很多人背会的第一首诗。不讲什么大道理，只是纯粹地感受春天的清晨，感受一场雨后的落花。简单的欣喜，往往最能治愈人心。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "欣然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_051",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0037-975603bb",
+      "text": "自古逢秋悲寂寥，我言秋日胜春朝。\n晴空一鹤排云上，便引诗情到碧霄。",
+      "granularity": "work",
+      "char_count": 33,
+      "author_name": "刘禹锡",
+      "era": "中唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社版",
+      "source_id": null,
+      "source_title": "《秋词二首·其一》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "诗人被贬朗州，却一反前人悲秋的传统，写出了秋天的生机与壮丽。",
+      "curator_note": "谁说秋天就一定是萧瑟凄凉的？只要心里充满力量，哪怕在万物凋零的季节，也能看到仙鹤冲天而起的壮阔。送给正在逆境中奋斗的你。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_052",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0038-6d5c1021",
+      "text": "莫听穿林打叶声，何妨吟啸且徐行。竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。\n料峭春风吹酒醒，微冷，山头斜照却相迎。回首向来萧瑟处，归去，也无风雨也无晴。",
+      "granularity": "work",
+      "char_count": 74,
+      "author_name": "苏轼",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局2011年点校本《东坡词》",
+      "source_id": null,
+      "source_title": "《定风波·莫听穿林打叶声》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "此词作于苏轼被贬黄州第三年，途中遇雨，同行皆狼狈，苏轼独泰然自若。",
+      "curator_note": "风雨无常是人生的常态，但走得从容还是狼狈，取决于自己的心境。当一切尘埃落定回头再看，不管是风雨还是晴天，都已不再重要。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "词",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "从容",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_053",
+        "relevance_score": 10
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0039-127a6e5b",
+      "text": "朝辞白帝彩云间，千里江陵一日还。\n两岸猿声啼不住，轻舟已过万重山。",
+      "granularity": "work",
+      "char_count": 33,
+      "author_name": "李白",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《早发白帝城》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "李白在流放夜郎途中遇赦，乘舟东下江陵时所作。",
+      "curator_note": "当你熬过了最艰难的日子，回头再看那些曾经震耳欲聋的阻碍，其实都已经被远远甩在了身后。这份如释重负的轻快感，太让人舒心了。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "欣然",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_054",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0040-7fff3d1e",
+      "text": "千山鸟飞绝，万径人踪灭。\n孤舟蓑笠翁，独钓寒江雪。",
+      "granularity": "work",
+      "char_count": 25,
+      "author_name": "柳宗元",
+      "era": "中唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《江雪》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "柳宗元被贬永州后，借这首诗表达了自己孤高不屈的精神操守。",
+      "curator_note": "冰天雪地里，一个人的垂钓，不是为了鱼，而是为了守住内心的那份清净。当你觉得世界太吵闹，不妨读读这首诗，给灵魂洗个冷水澡。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "独处",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "归隐",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_055",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0041-c5008beb",
+      "text": "海上生明月，天涯共此时。\n情人怨遥夜，竟夕起相思。\n灭烛怜光满，披衣觉露滋。\n不堪盈手赠，还寝梦佳期。",
+      "granularity": "work",
+      "char_count": 51,
+      "author_name": "张九龄",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《望月怀远》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "张九龄遭贬荆州，月夜思乡怀人而作此诗。",
+      "curator_note": "想念一个人的时候，看看天上的月亮吧，也许对方也正在看着同一轮明月。这份深沉而克制的思念，带着一种古典的从容与平和。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "思乡",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "岁时",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_056",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0042-4a6f4b1a",
+      "text": "众鸟高飞尽，孤云独去闲。\n相看两不厌，只有敬亭山。",
+      "granularity": "work",
+      "char_count": 25,
+      "author_name": "李白",
+      "era": "盛唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《独坐敬亭山》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "李白晚年历经沧桑，独自游览敬亭山时，写下了这首充满禅意的诗。",
+      "curator_note": "当身边的人和事都渐渐散去，能懂你的，或许只剩下一座沉默的山。这不是一种悲哀，而是一种看透世事后的极致独处与自在。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "独处",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "归隐",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_057",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0043-c08ddc2b",
+      "text": "元丰六年十月十二日夜，解衣欲睡，月色入户，欣然起行。念无与为乐者，遂至承天寺寻张怀民。怀民亦未寝，相与步于中庭。庭下如积水空明，水中藻、荇交横，盖竹柏影也。何夜无月？何处无竹柏？但少闲人如吾两人者耳。",
+      "granularity": "work",
+      "char_count": 100,
+      "author_name": "苏轼",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局1986年点校本《苏轼文集》",
+      "source_id": null,
+      "source_title": "《记承天寺夜游》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "苏轼贬谪黄州期间的一个秋夜，与同样被贬的朋友张怀民同游寺院。",
+      "curator_note": "世界上最美好的事之一，就是当你半夜睡不着想去散步时，刚好有个朋友也醒着，并且愿意陪你。这份在低谷期互相取暖的平静，十分动人。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "独处",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "友情",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_058",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0044-16d0f0db",
+      "text": "月落乌啼霜满天，江枫渔火对愁眠。\n姑苏城外寒山寺，夜半钟声到客船。",
+      "granularity": "work",
+      "char_count": 33,
+      "author_name": "张继",
+      "era": "中唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《枫桥夜泊》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "张继安史之乱后避乱江南，夜泊苏州城外的枫桥，写下羁旅之愁。",
+      "curator_note": "夜深人静，一个人漂泊在外，远处的钟声敲碎了原本的寂静，也敲在旅人的心上。这种孤独感，每个离家在外的人都曾深有体会。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "孤独",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "惆怅",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "思乡",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_059",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0045-8f73da21",
+      "text": "枯藤老树昏鸦，小桥流水人家，古道西风瘦马。夕阳西下，断肠人在天涯。",
+      "granularity": "work",
+      "char_count": 33,
+      "author_name": "马致远",
+      "era": "元代",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "人民文学出版社版",
+      "source_id": null,
+      "source_title": "《天净沙·秋思》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "被誉为“秋思之祖”，寥寥数语勾勒出深秋晚景与游子的凄凉。",
+      "curator_note": "哪怕风景再美，如果没有归宿，所有的景象也都染上了凄凉的色彩。一句‘断肠人’，道尽了多少在外打拼者的心酸与疲惫。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "曲",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "苍凉",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "孤独",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "思乡",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_059",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0046-6fa8bb7b",
+      "text": "北冥有鱼，其名为鲲。鲲之大，不知其几千里也；化而为鸟，其名为鹏。鹏之背，不知其几千里也；怒而飞，其翼若垂天之云。",
+      "granularity": "fragment",
+      "char_count": 56,
+      "author_name": "庄子",
+      "era": "先秦",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《庄子·逍遥游》节选",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "这是《庄子》内篇的第一篇首段，以夸张的想象描绘了鲲鹏的宏大。",
+      "curator_note": "有时候我们的烦恼，只是因为视野被眼前的方寸之地局限了。想象一下鲲鹏展翅九万里的气势，世界那么大，别让自己活得太憋屈。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "希望",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "自省",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "治学",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_060",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0047-eac7fae4",
+      "text": "夫人之相与，俯仰一世，或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至。",
+      "granularity": "fragment",
+      "char_count": 72,
+      "author_name": "王羲之",
+      "era": "东晋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社版",
+      "source_id": null,
+      "source_title": "《兰亭集序》节选",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "王羲之与名士在会稽山阴之兰亭雅集，作此序以记录当时的欢聚与人生感慨。",
+      "curator_note": "无论是安静地待在屋里，还是肆意地拥抱世界，只要能找到让自己快乐的方式，哪怕只有片刻的满足，也是极好的。生活，就是要找到自己的节奏。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "散文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "自省",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_061",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0048-9d17a965",
+      "text": "客亦知夫水与月乎？逝者如斯，而未尝往也；盈虚者如彼，而卒莫消长也。盖将自其变者而观之，则天地曾不能以一瞬；自其不变者而观之，则物与我皆无尽也，而又何羡乎！",
+      "granularity": "fragment",
+      "char_count": 77,
+      "author_name": "苏轼",
+      "era": "北宋",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局1986年点校本《苏轼文集》",
+      "source_id": null,
+      "source_title": "《前赤壁赋》节选",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "面对客人的悲观感叹，苏轼借水与月阐述了变与不变的辩证哲理。",
+      "curator_note": "看问题的角度决定了我们的心境。如果只盯着失去的部分看，难免悲观；如果从永恒的层面看，一切经历都是生命的财富。学会转换视角，天地自然宽广。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "赋",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "哲思",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "平静",
+        "tag_type": "情感基调",
+        "valence": 0
+      },
+      {
+        "tag_name": "无常",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "山水",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_062",
+        "relevance_score": 9
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0049-bbfaf92f",
+      "text": "同是天涯沦落人，相逢何必曾相识！\n我从去年辞帝京，谪居卧病浔阳城。",
+      "granularity": "fragment",
+      "char_count": 33,
+      "author_name": "白居易",
+      "era": "中唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "中华书局版",
+      "source_id": null,
+      "source_title": "《琵琶行》节选",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": true,
+      "background_knowledge": "白居易被贬江州司马，听闻琵琶女身世后产生深切共鸣，写下这句千古名言。",
+      "curator_note": "在经历低谷时，最能抚慰人心的往往不是高高在上的说教，而是遇到一个同样受过伤、懂得你痛楚的陌生人。这份惺惺相惜，让人落泪也让人温暖。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "诗",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "遗憾",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "惆怅",
+        "tag_type": "情感基调",
+        "valence": -1
+      },
+      {
+        "tag_name": "挫折",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "羁旅",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_063",
+        "relevance_score": 8
+      }
+    ]
+  },
+  {
+    "content": {
+      "id": "c0050-80e50017",
+      "text": "山不在高，有仙则名。水不在深，有龙则灵。斯是陋室，惟吾德馨。苔痕上阶绿，草色入帘青。谈笑有鸿儒，往来无白丁。可以调素琴，阅金经。无丝竹之乱耳，无案牍之劳形。南阳诸葛庐，西蜀子云亭。孔子云：何陋之有？",
+      "granularity": "essay",
+      "char_count": 99,
+      "author_name": "刘禹锡",
+      "era": "中唐",
+      "civilization": "中国",
+      "original_language": null,
+      "translator": null,
+      "edition": "上海古籍出版社版",
+      "source_id": null,
+      "source_title": "《陋室铭》",
+      "authority_level": "L1",
+      "origin_uncertain": false,
+      "standalone_ok": null,
+      "background_knowledge": "刘禹锡因参加政治革新运动被贬，地方官多次刁难，安排其住于陋室，他提笔写下此文刻于石上。",
+      "curator_note": "环境简陋又怎样？只要内心理想丰满、品德高尚，外在的物质条件根本困不住一个自由的灵魂。面对生活的不公与刁难，不用抱怨，过好自己充实的日子，就是最有力的反击。这篇不足百字的短文，读来掷地有声，充满力量。",
+      "external_source": null,
+      "last_pushed_at": null,
+      "view_count": 0,
+      "favorite_count": 0
+    },
+    "tags": [
+      {
+        "tag_name": "骈文",
+        "tag_type": "体裁"
+      },
+      {
+        "tag_name": "豁达",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "知足",
+        "tag_type": "情感基调",
+        "valence": 1
+      },
+      {
+        "tag_name": "归隐",
+        "tag_type": "主题"
+      },
+      {
+        "tag_name": "日常",
+        "tag_type": "主题"
+      }
+    ],
+    "concept_mapping": [
+      {
+        "concept_id": "concept_064",
+        "relevance_score": 9
+      }
+    ]
+  }
+]

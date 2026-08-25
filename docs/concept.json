@@ -1,0 +1,386 @@
+[
+  {
+    "concept_id": "concept_001",
+    "name": "随遇而安",
+    "explanation": "无论身处何种境遇，都能坦然接纳、安然自处，不因外境变化而心生动荡。",
+    "weight": 8
+  },
+  {
+    "concept_id": "concept_002",
+    "name": "知足常乐",
+    "explanation": "对已拥有的心怀满足，不因未得到的而心生怨怼。",
+    "weight": 8
+  },
+  {
+    "concept_id": "concept_003",
+    "name": "顺其自然",
+    "explanation": "不强求、不抗拒，让事情按照本来的节奏发展。",
+    "weight": 8
+  },
+  {
+    "concept_id": "concept_004",
+    "name": "守静致远",
+    "explanation": "在纷扰中保持内心安定，才能看得更远、走得更稳。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_005",
+    "name": "得失随缘",
+    "explanation": "对得到和失去都能坦然面对，不患得患失。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_006",
+    "name": "向光而行",
+    "explanation": "即便身处黑暗或低谷，仍相信并朝向希望前行。",
+    "weight": 8
+  },
+  {
+    "concept_id": "concept_007",
+    "name": "苦中作乐",
+    "explanation": "身处逆境仍能从细微处发现值得欣喜的事物。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_008",
+    "name": "万物并育",
+    "explanation": "承认世间万物各有其位、各有其时，不必事事争先。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_009",
+    "name": "慎独自省",
+    "explanation": "独处时依然保持对自己言行的省察与要求。",
+    "weight": 5
+  },
+  {
+    "concept_id": "concept_010",
+    "name": "向死而生",
+    "explanation": "正视终有一死的处境，反而更清醒、更珍惜地活在当下。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_011",
+    "name": "各美其美",
+    "explanation": "各人有各人的活法与好处，不必用别人的标准衡量自己。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_012",
+    "name": "宽以待己",
+    "explanation": "犯错后能像对朋友一样宽容自己，而不是一味苛责。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_013",
+    "name": "心平气和",
+    "explanation": "遇到委屈或不公时，先安顿情绪，再想办法应对。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_014",
+    "name": "当断则断",
+    "explanation": "面对纠结的抉择，与其无休止拖延，不如认清自己真正想要的。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_015",
+    "name": "自知者明",
+    "explanation": "看清自己的处境和能力，比一味迎合他人期待更重要。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_016",
+    "name": "事上磨练",
+    "explanation": "真正的成长发生在具体做事、遭遇挫折的过程之中，而不是空想。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_017",
+    "name": "厚积薄发",
+    "explanation": "眼下的停滞和迷茫，往往是在为将来的转机做准备。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_018",
+    "name": "忙里偷闲",
+    "explanation": "再紧张的日子里，也要给自己留一点喘息的空隙。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_019",
+    "name": "知足不辱",
+    "explanation": "懂得适可而止，才不会被欲望和攀比拖着走。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_020",
+    "name": "缘起缘灭",
+    "explanation": "聚散离合本是常态，好好告别也是一种圆满。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_021",
+    "name": "守望相助",
+    "explanation": "人与人之间的牵挂和扶持，是熬过难关最实在的力量。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_022",
+    "name": "苦尽甘来",
+    "explanation": "眼前的难熬终会过去，不必急于现在就看到结果。",
+    "weight": 7
+  },
+  {
+    "concept_id": "concept_023",
+    "name": "不忘初心",
+    "explanation": "走远了、累了的时候，回头看看当初为什么出发。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_024",
+    "name": "量力而行",
+    "explanation": "尽己所能就好，不必用别人的速度要求自己。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_025",
+    "name": "一期一会",
+    "explanation": "珍惜眼前这一次相聚，因为很多相遇不会重来。",
+    "weight": 6
+  },
+  {
+    "concept_id": "concept_026",
+    "name": "寻找自我",
+    "weight": 8,
+    "explanation": "在复杂的世俗生活中，坚持探求真实的内心需求与生命意义。"
+  },
+  {
+    "concept_id": "concept_027",
+    "name": "直面内心",
+    "weight": 6,
+    "explanation": "不逃避内心的空虚与宁静，在独处中完成与自己的对话。"
+  },
+  {
+    "concept_id": "concept_028",
+    "name": "敬畏生命",
+    "weight": 9,
+    "explanation": "无论生命处于何种阶段，都以饱满平和的姿态去迎接。"
+  },
+  {
+    "concept_id": "concept_029",
+    "name": "生命纯粹",
+    "weight": 6,
+    "explanation": "摒弃外在的喧嚣，回归到对爱、知识与同理心的纯粹追求。"
+  },
+  {
+    "concept_id": "concept_030",
+    "name": "生活意趣",
+    "weight": 8,
+    "explanation": "在平凡细微的日常事物中，发现并享受生活的乐趣与生机。"
+  },
+  {
+    "concept_id": "concept_031",
+    "name": "时光流逝",
+    "weight": 5,
+    "explanation": "察觉并接受时间不可逆转的本质，引发对生命存在状态的思考。"
+  },
+  {
+    "concept_id": "concept_032",
+    "name": "平凡微光",
+    "weight": 7,
+    "explanation": "在普通人的寻常生活与微小举动中，捕捉到温暖人心的力量。"
+  },
+  {
+    "concept_id": "concept_033",
+    "name": "静谧陪伴",
+    "weight": 8,
+    "explanation": "摒弃外在繁杂，享受与相爱之人默默相伴的简单美好。"
+  },
+  {
+    "concept_id": "concept_034",
+    "name": "相对互存",
+    "weight": 6,
+    "explanation": "认识到事物之间的相对性，超越自我中心的局限，达到思想的平和。"
+  },
+  {
+    "concept_id": "concept_035",
+    "name": "生命韧性",
+    "weight": 9,
+    "explanation": "在困境中不屈服，以乐观豁达的心态接受并超越命运的安排。"
+  },
+  {
+    "concept_id": "concept_036",
+    "name": "残缺之美",
+    "weight": 4,
+    "explanation": "看透生活表象下的繁杂与无奈，接受事物本身的不完美。"
+  },
+  {
+    "concept_id": "concept_037",
+    "name": "充实无悔",
+    "weight": 6,
+    "explanation": "在时间长河中尽力生活，不留下虚度的遗憾，与岁月相互成就。"
+  },
+  {
+    "concept_id": "concept_038",
+    "name": "深情专一",
+    "weight": 7,
+    "explanation": "经历繁华世事后，内心依然坚定地守护一份纯粹的感情。"
+  },
+  {
+    "concept_id": "concept_039",
+    "name": "执念与遗憾",
+    "weight": 4,
+    "explanation": "对极致美好的事物产生深刻依恋，并为其无法长久而感到怅惘。"
+  },
+  {
+    "concept_id": "concept_040",
+    "name": "精神不老",
+    "weight": 8,
+    "explanation": "打破年龄与常规的束缚，保持内心的活力与进取。"
+  },
+  {
+    "concept_id": "concept_041",
+    "name": "自我认同",
+    "weight": 8,
+    "explanation": "无论外界评价如何，始终坚信自身的存在价值与能力。"
+  },
+  {
+    "concept_id": "concept_042",
+    "name": "田园之趣",
+    "weight": 7,
+    "explanation": "远离世俗喧嚣，在简单自然的日常生活中获得心灵的平静。"
+  },
+  {
+    "concept_id": "concept_043",
+    "name": "情谊超越时空",
+    "weight": 7,
+    "explanation": "真挚的感情能够克服物理距离的障碍，保持长久的共鸣。"
+  },
+  {
+    "concept_id": "concept_044",
+    "name": "打破偏见",
+    "weight": 6,
+    "explanation": "意识到个体经验的局限性，不以自我为中心去揣度他人。"
+  },
+  {
+    "concept_id": "concept_045",
+    "name": "人生过客",
+    "weight": 7,
+    "explanation": "认识到生命的短暂与流转本质，减轻对俗世名利的执着。"
+  },
+  {
+    "concept_id": "concept_046",
+    "name": "内心澄澈",
+    "weight": 7,
+    "explanation": "摒除私心杂念，达到一种光明坦荡、无愧无求的精神境界。"
+  },
+  {
+    "concept_id": "concept_047",
+    "name": "初见美好",
+    "weight": 4,
+    "explanation": "对事物最初完美状态的深切怀念与对改变的无奈感伤。"
+  },
+  {
+    "concept_id": "concept_048",
+    "name": "情绪宣泄",
+    "weight": 4,
+    "explanation": "直面内心无法排解的苦闷，承认逃避无用，寻求真实的情感释放。"
+  },
+  {
+    "concept_id": "concept_049",
+    "name": "高瞻远瞩",
+    "weight": 9,
+    "explanation": "立下宏伟的志向，不被眼前的微小障碍所阻挡。"
+  },
+  {
+    "concept_id": "concept_050",
+    "name": "内心空灵",
+    "weight": 8,
+    "explanation": "排除外界干扰，达到物我两忘的静谧精神境界。"
+  },
+  {
+    "concept_id": "concept_051",
+    "name": "感受当下",
+    "weight": 8,
+    "explanation": "专注体验眼前最微小、最纯粹的自然变化与生命悸动。"
+  },
+  {
+    "concept_id": "concept_052",
+    "name": "逆向思维",
+    "weight": 8,
+    "explanation": "不盲从大众的消极判断，在困境中主动发掘积极的一面。"
+  },
+  {
+    "concept_id": "concept_053",
+    "name": "超越得失",
+    "weight": 9,
+    "explanation": "在人生的风雨中保持定力，最终达到不以物喜、不以己悲的境界。"
+  },
+  {
+    "concept_id": "concept_054",
+    "name": "轻装前行",
+    "weight": 9,
+    "explanation": "卸下过往的沉重包袱，以轻盈欢快的心态迎接新生活。"
+  },
+  {
+    "concept_id": "concept_055",
+    "name": "精神洁癖",
+    "weight": 6,
+    "explanation": "在恶劣或孤立的环境中，依然坚守自己的原则与高洁品格。"
+  },
+  {
+    "concept_id": "concept_056",
+    "name": "共情连接",
+    "weight": 6,
+    "explanation": "通过共同的自然意象，在心理上跨越物理距离与他人产生连接。"
+  },
+  {
+    "concept_id": "concept_057",
+    "name": "物我相融",
+    "weight": 7,
+    "explanation": "摆脱人际交往的疲惫，在大自然中找到深刻的情感共鸣与依托。"
+  },
+  {
+    "concept_id": "concept_058",
+    "name": "患难之交",
+    "weight": 7,
+    "explanation": "在人生的失意阶段，与志同道合的朋友相互陪伴，分享简单的快乐。"
+  },
+  {
+    "concept_id": "concept_059",
+    "name": "漂泊无依",
+    "weight": 3,
+    "explanation": "远离故土，在异乡的深夜中深刻感受到自身的孤独与无助。"
+  },
+  {
+    "concept_id": "concept_060",
+    "name": "拓宽格局",
+    "weight": 8,
+    "explanation": "跳出日常琐事的束缚，以更广阔的视角看待世界与自身。"
+  },
+  {
+    "concept_id": "concept_061",
+    "name": "活法多样",
+    "weight": 6,
+    "explanation": "承认人生的选择没有标准答案，重要的是找到让自己自洽的生活方式。"
+  },
+  {
+    "concept_id": "concept_062",
+    "name": "辩证看待",
+    "weight": 7,
+    "explanation": "突破单一视角的局限，在变与不变中找到心理的平衡点。"
+  },
+  {
+    "concept_id": "concept_063",
+    "name": "伤痛共鸣",
+    "weight": 5,
+    "explanation": "通过共同的挫折经历，在陌生人之间建立起深刻的心理连结与慰藉。"
+  },
+  {
+    "concept_id": "concept_064",
+    "name": "精神富足",
+    "weight": 9,
+    "explanation": "用内在的修养与追求，去抵御和超越物质环境的贫乏与不公。"
+  }
+]
