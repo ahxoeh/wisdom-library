@@ -1,3 +1,6 @@
+# 仅用于批次1的一次性历史数据迁移，禁止在生成新批次时复用或参考其中的edition映射。
+# THIS SCRIPT IS DEPRECATED AND ARCHIVED.
+
 import json
 import os
 import shutil

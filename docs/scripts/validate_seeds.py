@@ -15,17 +15,13 @@ VALENCE_MAP = {
 CONTROLLED_CIVILIZATIONS = ["中国", "希腊罗马", "欧洲", "南亚", "中东", "拉美", "其他"]
 CONTROLLED_AUTHORITY = ["L1", "L2", "L3"]
 
-def validate():
-    file_path = "data/seeds/wisdom_seed_batch_01.json"
-    concept_path = "concept.json"
-    
+import argparse
+import glob
+
+def validate_file(file_path, valid_concept_ids):
     with open(file_path, "r", encoding="utf-8") as f:
         data = json.load(f)
         
-    with open(concept_path, "r", encoding="utf-8") as f:
-        concepts = json.load(f)
-        valid_concept_ids = {c["concept_id"] for c in concepts}
-
     errors = []
     
     granularity_dist = {"seed": 0, "work": 0, "fragment": 0, "essay": 0, "book": 0}
@@ -35,6 +31,16 @@ def validate():
     for idx, item in enumerate(data):
         c = item["content"]
         granularity = c.get("granularity")
+
+        # granularity 枚举校验
+        if granularity not in ["seed", "fragment", "work", "essay", "book"]:
+            errors.append(f"Item {idx}: Invalid granularity '{granularity}'")
+
+        # book 类型的文本长度校验
+        text = c.get("text", "")
+        if granularity == "book" and len(text) > 100:
+            errors.append(f"Item {idx}: Text length {len(text)} violates book constraint (<= 100)")
+
         granularity_dist[granularity] = granularity_dist.get(granularity, 0) + 1
         civ = c.get("civilization")
         civ_dist[civ] = civ_dist.get(civ, 0) + 1
@@ -120,17 +126,52 @@ def validate():
             if "weight" in cmap or "explanation" in cmap:
                 errors.append(f"Item {idx}: concept_mapping should not contain weight or explanation")
 
+    print(f"\n--- Validating {file_path} ---")
     if errors:
         print("Validation Failed:")
         for err in errors:
             print(err)
     else:
         print("Validation Passed Successfully!")
-        print("\n--- Distribution Summary ---")
+        print("--- Distribution Summary ---")
         print(f"Total Items: {len(data)}")
         print(f"Granularity: {granularity_dist}")
         print(f"Valence (Primary): {valence_dist}")
         print(f"Civilization: {civ_dist}")
+    return len(errors) == 0
+
+def main():
+    parser = argparse.ArgumentParser(description="Validate wisdom seed JSON files.")
+    parser.add_argument("file_paths", nargs="*", help="Path(s) to the JSON file(s) to validate.")
+    args = parser.parse_args()
+
+    concept_path = "concept.json"
+    if not os.path.exists(concept_path):
+        concept_path = os.path.join(os.path.dirname(__file__), "..", "concept.json")
+
+    with open(concept_path, "r", encoding="utf-8") as f:
+        concepts = json.load(f)
+        valid_concept_ids = {c["concept_id"] for c in concepts}
+
+    files_to_validate = args.file_paths
+    if not files_to_validate:
+        # Default to all wisdom_seed_batch_*.json in data/seeds/
+        seeds_dir = "data/seeds"
+        if not os.path.exists(seeds_dir):
+            seeds_dir = os.path.join(os.path.dirname(__file__), "..", "data", "seeds")
+        files_to_validate = glob.glob(os.path.join(seeds_dir, "wisdom_seed_batch_*.json"))
+
+    if not files_to_validate:
+        print("No files found to validate.")
+        return
+
+    all_passed = True
+    for file_path in files_to_validate:
+        if not validate_file(file_path, valid_concept_ids):
+            all_passed = False
+
+    if not all_passed:
+        exit(1)
 
 if __name__ == "__main__":
-    validate()
+    main()

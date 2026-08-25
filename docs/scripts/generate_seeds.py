@@ -9,6 +9,29 @@ class SeedGenerator:
         self.concept_ids = {c["concept_id"]: c for c in self.concepts}
         self.items = []
         self.proposals = []
+        self.existing_records = self._load_existing_records()
+
+    def _load_existing_records(self):
+        import glob
+        records = set()
+        seeds_dir = "data/seeds"
+        if not os.path.exists(seeds_dir):
+            seeds_dir = os.path.join(os.path.dirname(__file__), "..", "data", "seeds")
+
+        for file_path in glob.glob(os.path.join(seeds_dir, "wisdom_seed_batch_*.json")):
+            try:
+                with open(file_path, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                    for item in data:
+                        c = item.get("content", {})
+                        text = c.get("text")
+                        author = c.get("author_name")
+                        source = c.get("source_title")
+                        if text and author and source:
+                            records.add((text, author, source))
+            except Exception as e:
+                print(f"Warning: could not read {file_path} for deduplication check: {e}")
+        return records
 
     def _load_concepts(self):
         if not os.path.exists(self.concept_file):
@@ -29,6 +52,16 @@ class SeedGenerator:
         """
         concept_mappings should be a list of dicts: [{"concept_id": "concept_xxx", "relevance_score": 8}]
         """
+        # Deduplication check
+        if (text, author, source_title) in self.existing_records:
+            raise ValueError(f"Duplicate record rejected: text='{text[:20]}...', author='{author}', source='{source_title}' already exists in previous batches.")
+
+        # Check against in-memory items in current run
+        for existing_item in self.items:
+            c = existing_item.get("content", {})
+            if c.get("text") == text and c.get("author_name") == author and c.get("source_title") == source_title:
+                raise ValueError(f"Duplicate record rejected: text='{text[:20]}...', author='{author}', source='{source_title}' already exists in current batch.")
+
         # Validate concept IDs
         for cmap in concept_mappings:
             cid = cmap.get("concept_id")
